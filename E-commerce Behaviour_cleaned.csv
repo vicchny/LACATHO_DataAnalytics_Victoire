@@ -1,0 +1,10 @@
+Column;Check performed;Result;Action taken
+All columns;Missing values check;0;no
+All columns;Duplicate rows check;0;no
+Age;Range check;18-69;no
+Annual_Income_kUSD;Range check;18-138;no
+Spending_Score_1_to_100;Range check;1-100;no
+Purchase_Amount_USD;Range check;13,5-749,81;Converted decimal separator from dot to comma
+Customer_Satisfaction_Rating;Range check;1 to 5;no
+Discount_Applied;Category check;T/F;no
+Transaction_ID;Uniqueness check;All unique;no
